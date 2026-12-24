@@ -8,6 +8,4 @@
 
 ### Problem 4 - Double-Ended Circular Queue of Integers
 
-### Problem 5 - Stack of Integers
-
-### Problem 6 - Queue of Integers
+### Problem 5 - Stack/Queue of Integers
