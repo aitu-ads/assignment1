@@ -67,4 +67,11 @@ public class IntDeque {
     public int[] toArray(){
         return null;
     }
+
+    @Override
+    public String toString() {
+        // should print logical view of the deque from the first element to the last
+        // e.g. [5, 3, 6, 7], 5 is the first element, and 7 is the last
+        return array.toString();
+    }
 }

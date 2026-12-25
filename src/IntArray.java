@@ -114,6 +114,7 @@ public class IntArray {
     }
 
     // removes duplicates from the array in-place
+    // so that [1, 2, 3, 4, 2, 1, 5, 2, 3] becomes [1, 2, 3, 4, 5]
     public void removeDuplicates(){
         // your code here
     }
